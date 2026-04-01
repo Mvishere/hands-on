@@ -17,3 +17,5 @@ with open('model.pkl', 'wb') as f:
 
 print("Model trained and saved as 'model.pkl'.")
 
+print("Model training complete.")
+print("Model training complete. Coefficients and intercept printed above.")
