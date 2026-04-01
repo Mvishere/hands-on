@@ -5,6 +5,7 @@ import numpy as np
 
 # Generate sample data for training
 X, y = make_regression(n_samples=100, n_features=5, noise=10, random_state=42)
+print("Sample data generated for training.")
 
 # Create and train the model
 model = LinearRegression()
@@ -15,7 +16,6 @@ with open('model.pkl', 'wb') as f:
     pickle.dump(model, f)
 
 print("testing model training...")
-print("Model trained and saved as model.pkl")
 
 print("Model trained and saved as model.pkl")
 print(f"Coefficients: {model.coef_}")
