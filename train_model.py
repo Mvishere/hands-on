@@ -15,8 +15,5 @@ model.fit(X, y)
 with open('model.pkl', 'wb') as f:
     pickle.dump(model, f)
 
-print("testing model training...")
+print("Model trained and saved as 'model.pkl'.")
 
-print("Model trained and saved as model.pkl")
-print(f"Coefficients: {model.coef_}")
-print(f"Intercept: {model.intercept_}")
